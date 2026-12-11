@@ -7,7 +7,7 @@ Created with QGIS2WebMap by NIKA.
 HOW TO OPEN IT
 --------------
 
-Extract this zip, then open index.html.
+Upload this folder to a web server and open index.html from there. Keep index.html and onlymap.js together. Opening index.html straight off your disk will not work: browsers refuse to load the runtime that way, which is what the single-file export is for.
 
 It works in any modern web browser - Chrome, Edge, Firefox or Safari. You do not
 need QGIS, an account, or an internet connection.
@@ -19,7 +19,7 @@ WHAT IS IN THE FILE
 Everything. The map, its styling and all of its data are inside the file itself,
 which is why it works offline and why you can copy it anywhere.
 
-This map is 3.3 MB and contains 8 map features.
+This map is 8.7 MB and contains 8 map features.
 
 
 PRIVACY
